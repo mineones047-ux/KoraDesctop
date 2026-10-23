@@ -10,7 +10,7 @@ export default tseslint.config(
   {
     ignores: [
       'dist/**', 'dist-electron/**', 'release/**', 'target/**', 'node_modules/**',
-      '.freebuff/**', '**/*.cjs', '**/*.mjs',
+      '**/*.cjs', '**/*.mjs',
     ],
   },
   ...tseslint.configs.recommended,

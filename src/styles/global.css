@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Palette from the approved HTML/CSS mockup (.freebuff/ui-design/style.css):
+/* Palette from the approved HTML/CSS mockup:
    steel dark surfaces, one accent per theme, selection states on a muted
    accent surface (--kora-accent-soft) instead of an over-bright accent. */
 
